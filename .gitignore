@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs and local files
+*.log
+*.tmp
+*.bak
+
+# Screenshots (tracked separately — add real ones manually)
+screenshots/*.png
+screenshots/*.jpg
+screenshots/*.jpeg
+
+# MediaPipe model caches
+__mediapipe_cache__/
+
+# Downloaded MediaPipe model
+models/
